@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+
+.container{
+	background-color: white;
+	padding: 20px;
+}
+
+.container h2{
+	color: teal;
+}
+
+input[type="text"], textarea[name="desk"], textarea[name="req"]{
+
+	width: 100%;
+	box-sizing: border-box;
+	margin: 15px 0px;
+	padding: 12px 20px;
+
+}
+select[name="job"],select[name="type"]{
+	width: 100%;
+	box-sizing: border-box;
+	margin: 15px 0px;
+	padding: 12px 20px;
+}
+
+
+button{
+
+	margin: 15px 0px;
+	padding: 20px;
+	font-size: 18px;
+	width: 100%;
+	background-color: #265073;
+	color: whitesmoke;
+	border: none;
+
+}
